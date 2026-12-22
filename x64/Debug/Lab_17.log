@@ -1,0 +1,11 @@
+﻿  Source.c
+C:\Users\Артем\Desktop\Учеба\Программирование\Apps\Lab_17\Lab_17\Source.c(162,9): warning C4098: NumberOne: функция типа "void", возвращающая значение
+C:\Users\Артем\Desktop\Учеба\Программирование\Apps\Lab_17\Lab_17\Source.c(171,9): warning C4098: NumberOne: функция типа "void", возвращающая значение
+C:\Users\Артем\Desktop\Учеба\Программирование\Apps\Lab_17\Lab_17\Source.c(315,9): warning C4098: NumberTwo: функция типа "void", возвращающая значение
+C:\Users\Артем\Desktop\Учеба\Программирование\Apps\Lab_17\Lab_17\Source.c(324,9): warning C4098: NumberTwo: функция типа "void", возвращающая значение
+C:\Users\Артем\Desktop\Учеба\Программирование\Apps\Lab_17\Lab_17\Source.c(327,5): warning C4013: full_array: нет определения; предполагается "extern" с возвратом типа "int"
+C:\Users\Артем\Desktop\Учеба\Программирование\Apps\Lab_17\Lab_17\Source.c(330,5): warning C4013: put_array: нет определения; предполагается "extern" с возвратом типа "int"
+C:\Users\Артем\Desktop\Учеба\Программирование\Apps\Lab_17\Lab_17\Source.c(517,13): warning C4098: HomeWork: функция типа "void", возвращающая значение
+Source.obj : error LNK2019: ссылка на неразрешенный внешний символ full_array в функции NumberTwo.
+Source.obj : error LNK2019: ссылка на неразрешенный внешний символ put_array в функции NumberTwo.
+C:\Users\Артем\Desktop\Учеба\Программирование\Apps\Lab_17\x64\Debug\Lab_17.exe : fatal error LNK1120: неразрешенных внешних элементов: 2
